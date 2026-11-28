@@ -1,0 +1,6 @@
+{
+  "name": "Vector Strike",
+  "description": "Fast-paced 3D tactical arena shooter with local Wi-Fi multiplayer and AI bot skirmishes for phones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Vector Strike</string>
+    <string name="tagline">LOCAL 3D ARENA COMBAT</string>
+    <string name="play_solo">Solo vs Bots</string>
+    <string name="host_lan">Host LAN Match</string>
+    <string name="join_lan">Join LAN Match</string>
+    <string name="settings">Settings</string>
+    <string name="callsign_label">Operator Callsign</string>
+    <string name="direct_ip_hint">Host IP (e.g. 192.168.43.1)</string>
+</resources>
